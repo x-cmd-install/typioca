@@ -47,12 +47,12 @@ Total: **2,770** lines of code across **52** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-02 | 0 | 0 | 0 | 0 | 2 | 0 |
-| 360d | 2025-12-04 | 0 | 0 | 0 | 0 | 3 | 0 |
-| last720d | 2024-12-09 | 0 | 0 | 3 | 3 | 6 | 1 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-03 | 0 | 0 | 0 | 0 | 2 | 0 |
+| 360d | 2025-12-05 | 0 | 0 | 0 | 0 | 3 | 0 |
+| last720d | 2024-12-10 | 0 | 0 | 3 | 3 | 6 | 1 |
 
 ## Release assets
 
@@ -64,17 +64,6 @@ Total: **2,770** lines of code across **52** files in the top 5 languages.
 | [typioca-win-amd64.exe](https://github.com/bloznelis/typioca/releases/download/3.1.0/typioca-win-amd64.exe) | 9.4 MiB | `other` |
 | [typioca-win-arm64.exe](https://github.com/bloznelis/typioca/releases/download/3.1.0/typioca-win-arm64.exe) | 8.9 MiB | `other` |
 
-## Distribution status
-
-Reported by **15** distros on [repology.org](https://repology.org/project/typioca). **12** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.1.0` | ✅ latest |
-| Nix unstable | `3.1.0` | ✅ latest |
-| Void | `3.1.0` | ✅ latest |
-| openSUSE Tumbleweed | `3.1.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for typioca lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `typioca` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +73,4 @@ Install metadata for typioca lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T05:10:17Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T05:48:54Z._
