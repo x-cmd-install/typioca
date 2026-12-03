@@ -1,21 +1,31 @@
-- repo: scoop
-  subrepo: main
+- repo: homebrew
+  srcname: typioca
+  visiblename: typioca
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Cozy typing speed tester in terminal
+- repo: tur
+  srcname: typioca
   binname: typioca
   visiblename: typioca
   version: 3.1.0
   origversion: null
   status: newest
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
+  summary: Cozy typing speed tester
+  maintainers:
+    - termux-user-repository@github
+- repo: void_x86_64
+  subrepo: x86_64
   srcname: typioca
+  binname: typioca
   visiblename: typioca
   version: 3.1.0
-  origversion: null
+  origversion: 3.1.0_2
   status: newest
-  summary: Cozy typing speed tester in terminal
+  summary: Minimal, terminal based typing speed tester
   maintainers:
-    - git@ieda.me
+    - duncaen@voidlinux.org
   licenses:
     - MIT
 - repo: aur
@@ -61,13 +71,6 @@
   origversion: null
   status: newest
   summary: Cozy typing speed tester in terminal
-- repo: homebrew
-  srcname: typioca
-  visiblename: typioca
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Cozy typing speed tester in terminal
 - repo: nix_stable_24_05
   srcname: typioca
   visiblename: typioca
@@ -101,7 +104,29 @@
     - figsoda@pm.me
   licenses:
     - MIT
+- repo: nix_stable_25_11
+  srcname: typioca
+  visiblename: typioca
+  version: 3.1.0
+  origversion: null
+  status: newest
+  summary: Cozy typing speed tester in terminal
+  maintainers:
+    - git@ieda.me
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
+  srcname: typioca
+  visiblename: typioca
+  version: 3.1.0
+  origversion: null
+  status: newest
+  summary: Cozy typing speed tester in terminal
+  maintainers:
+    - git@ieda.me
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: typioca
   visiblename: typioca
   version: 3.1.0
@@ -141,26 +166,12 @@
     - MIT
   categories:
     - Productivity/Text/Utilities
-- repo: tur
-  srcname: typioca
+- repo: scoop
+  subrepo: main
   binname: typioca
   visiblename: typioca
   version: 3.1.0
   origversion: null
   status: newest
-  summary: Cozy typing speed tester
-  maintainers:
-    - termux-user-repository@github
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: typioca
-  binname: typioca
-  visiblename: typioca
-  version: 3.1.0
-  origversion: 3.1.0_2
-  status: newest
-  summary: Minimal, terminal based typing speed tester
-  maintainers:
-    - duncaen@voidlinux.org
   licenses:
     - MIT
